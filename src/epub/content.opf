@@ -92,7 +92,6 @@
 		<dc:contributor id="transcriber-4">Wikisource</dc:contributor>
 		<meta property="file-as" refines="#transcriber-4">Wikisource</meta>
 		<link href="https://en.wikisource.org/" refines="#transcriber-4" rel="schema:url"/>
-		<link href="https://en.wikipedia.org/wiki/Wikisource" refines="#transcriber-4" rel="schema:sameAs"/>
 		<meta property="role" refines="#transcriber-4" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Hendrik Kaiber</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Kaiber, Hendrik</meta>
